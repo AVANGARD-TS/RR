@@ -58,7 +58,7 @@ ru:{
   g2p3:'Если жгут: 1 и 2 дома, <b>3-й в гарнизон</b>. Если не жгут: в гарнизон 1 отряд, галочки на 2 и 3.',
   g3t:'Группа 3 · Фарм',g3s:'Качаем бочки',
   g3p1:'До появления бочек — <b>смотрим на карту и летим туда, где больше всего боёв</b>: сжигаем противников, садимся в гарнизоны, помогаем захватывать здания. Задача — набить <b>180 000 личных очков</b>: сидя на бочках, такой возможности не будет.',
-  g3p2:'После появления бочек сидим <b>только на бочках</b>, отрядами 2–5. Группа выросла до <b>10 человек</b> — сюда же переведены Elena и Pika, чтобы закрыть больше бочек.',
+  g3p2:'После появления бочек сидим <b>только на бочках</b>, отрядами 2–5. Группа из <b>10 самых слабых</b> по силе — закрывают максимум бочек.',
   g3warn:'1-й отряд всегда дома и с галочками на воротах — иначе телепорт за ленту собьёт сбор сразу с нескольких точек. Если противник сильный: качаем 3–5 отрядами, 1 и 2 дома.',
   sq1:'1 отряд',sq2:'2 отряд',sq3:'3 отряд',sqHome:'1 дома',sq25:'2–5 отряды',
   s3h:'Центральный резервуар',s3tag:'Два сценария',
@@ -74,7 +74,7 @@ ru:{
   as1:'Группа 1 · соло и пары',as1hint:'Два сильнейших летают соло. Остальные — в парах по правилу «слабый помощник к сильной основе». Иконка копирования — скопировать для чата.',
   asNote:'<b>Правило 60 секунд.</b> Захват точки идёт <b>2 мин 40 сек</b>. Когда до конца вражеского таймера захвата остаётся <b>60 сек</b> — сильный (соло или с помощником) <b>делает ТП и летит сбивать</b>. Так цепочка не останавливается, а схема телепортации (бесплатно → 1 релокатор) не сбивается.',
   s6h:'Резерв · замены',s6tag:'Каждый выходит 1 раз',
-  resHint:'Замена делается <b>один раз за ивент</b>. Каждому резервисту уже подобран игрок для замены — тапни «Заменить», и резервист встанет в таблицу, на точку и в пары вместо выбывшего.',
+  resHint:'Замена делается <b>один раз за ивент</b>. Каждому резервисту подобран <b>уникальный игрок</b> — 1 резерв заменяет 1 игрока. Тапни «Заменить», и резервист встанет в таблицу, на точку и в пары вместо выбывшего.',
   s7h:'Схема телепортации',s7tag:'Тапай по шагам',
   tls1t:'Минута 0',tls1v:'Бесплатно',tls2t:'Через 1 мин',tls2v:'1 релокатор',tls3t:'Ещё через мин',tls3v:'Бесплатно',tls4t:'Далее',tls4v:'Повторяем',
   tl0:'<b>Переместились бесплатно</b> — начался таймер перезарядки телепорта. Дальше действуем по схеме и экономим релокаторы и алмазы.',
@@ -136,7 +136,7 @@ en:{
   g2p3:'If burned: squads 1 and 2 home, <b>3rd in garrison</b>. If not: squad 1 in garrison, checkmarks on 2 and 3.',
   g3t:'Group 3 · Farm',g3s:'Farming barrels',
   g3p1:'Before barrels appear — <b>watch the map and fly where the fighting is hottest</b>: burn enemies, sit in garrisons, help capture buildings. The goal is <b>180,000 solo points</b> — sitting on barrels you will not get there.',
-  g3p2:'After barrels appear we sit <b>on barrels only</b>, in squads 2–5. The group is now <b>10 players</b> — Elena and Pika joined to cover more barrels.',
+  g3p2:'After barrels appear we sit <b>on barrels only</b>, in squads 2–5. The group is the <b>10 weakest</b> by power — covering maximum barrels.',
   g3warn:'Squad 1 always stays home with gate checkmarks — otherwise teleporting behind the line breaks farming on several points at once. If the enemy is strong: farm in squads 3–5, squads 1 and 2 home.',
   sq1:'Squad 1',sq2:'Squad 2',sq3:'Squad 3',sqHome:'1 at home',sq25:'Squads 2–5',
   s3h:'Central Reservoir',s3tag:'Two scenarios',
@@ -152,7 +152,7 @@ en:{
   as1:'Group 1 · solos and pairs',as1hint:'The two strongest fly solo. The rest form pairs by the rule "weak backup to strong main". The copy icon copies for the chat.',
   asNote:'<b>The 60-second rule.</b> Capturing a point takes <b>2 min 40 sec</b>. When <b>60 sec</b> remain on the enemy capture timer — the strong player (solo or paired) <b>teleports and flies to break it</b>. The chain never stops and the teleport scheme (free → 1 relocator) stays intact.',
   s6h:'Reserve · Substitutions',s6tag:'Each subs in once',
-  resHint:'Substitution happens <b>once per event</b>. Each reserve player is already matched with a specific player — tap "Substitute" and the reserve takes his place in the table, on the point and in the pairs.',
+  resHint:'Substitution happens <b>once per event</b>. Each reserve player is matched with a <b>unique</b> player — 1 reserve replaces 1 player. Tap "Substitute" and the reserve takes his place in the table, on the point and in the pairs.',
   s7h:'Teleport Scheme',s7tag:'Tap the steps',
   tls1t:'Minute 0',tls1v:'Free',tls2t:'After 1 min',tls2v:'1 relocator',tls3t:'1 more min',tls3v:'Free',tls4t:'Then',tls4v:'Repeat',
   tl0:'<b>Teleported for free</b> — the teleport cooldown has started. Keep following the scheme to save relocators and gems.',
@@ -212,7 +212,6 @@ window.__I18N=__I18N;
 function t(k){var L=__I18N[LANG]||__I18N.ru;return (L[k]!==undefined?L[k]:(__I18N.ru[k]!==undefined?__I18N.ru[k]:k))}
 
 /* ============ СОСТАВ ============ */
-/* ============ СОСТАВ ============ */
 var ROSTER=[
   /* ===== ГРУППА 1 · УДАРНАЯ (2 соло + 2 пары = 6) ===== */
   {n:'Ms᭄ᴅᴇvɪʟᵝᵒˢˢ',g:1,role:'Основа',solo:true,p:[153,135,120],gates:[2,3]},
@@ -250,6 +249,7 @@ var ROSTER=[
   {n:'♡Б̶у̶л̶к̶а̶♡',g:3,role:'Бочки',p:[64,47,44],gates:[1]},
   {n:'OUNCE',g:3,role:'Бочки',p:[54,50,50],gates:[1]}
 ];
+
 var RES=[
   {n:'Ryouokay ¿?',p:[93,60,52],target:'Laksa'},
   {n:'Madmax',p:[76,54,44]},
@@ -260,7 +260,7 @@ var RES=[
   {n:'FanixRock',p:[64,41,38]},
   {n:'DAVID.',p:[56,42,35]}
 ];
-RES.forEach(function(r){r.used=false;r.sub=null});
+RES.forEach(function(r){r.used=false;r.sub=null;r._target=null});
 
 var G3=[],MID=[],SOLOS=[],G1A=[],G1H=[],PAIRS=[],STAGE_PAIRS=[],P={};
 
@@ -462,7 +462,6 @@ var asR=document.getElementById('asReset');if(asR)asR.addEventListener('click',f
 function renderPairs(){
   var pg=document.getElementById('pairGrid');pg.innerHTML='';
 
-  /* соло */
   SOLOS.forEach(function(s,i){
     var d=document.createElement('div');d.className='pair solo';
     d.innerHTML='<div class="ph2">'
@@ -479,7 +478,6 @@ function renderPairs(){
     pg.appendChild(d);
   });
 
-  /* пары */
   STAGE_PAIRS.forEach(function(p,i){
     var d=document.createElement('div');d.className='pair';
     d.innerHTML='<div class="ph2">'
@@ -498,29 +496,50 @@ function renderPairs(){
 }
 renderPairs();
 
-/* ============ РЕЗЕРВ ============ */
+/* ============ РЕЗЕРВ: уникальные цели ============ */
 function placeOf(name){
   for(var i=0;i<BLDS.length;i++)if(asState[i]&&asState[i].indexOf(name)>-1)return BLDS[i].l;
   return null;
 }
-function findMatch(res){
-  if(res.target){
-    var tgt=null;
-    ROSTER.forEach(function(r){if(r.n===res.target&&!r.replaced&&!r.isRes)tgt=r});
-    if(tgt)return tgt;
-  }
-  var best=null,bd=1e9;
-  ROSTER.forEach(function(r){
-    if(r.replaced||r.isRes)return;
-    if(r.n===res.n)return;
-    var d=Math.abs(r.p[0]-res.p[0]);
-    if(d<bd){bd=d;best=r}
+
+/* Считает уникальные цели: 1 резерв = 1 игрок.
+   Сначала явные таргеты, потом автоподбор среди ещё не занятых. */
+function computeResTargets(){
+  var claimed={};
+  RES.forEach(function(res){res._target=null});
+
+  /* проход 1: явные таргеты (Ryouokay → Laksa) */
+  RES.forEach(function(res){
+    if(res.used)return;
+    if(res.target&&!claimed[res.target]){
+      var found=null;
+      ROSTER.forEach(function(r){if(r.n===res.target&&!r.replaced&&!r.isRes&&!found)found=r});
+      if(found){res._target=found;claimed[found.n]=true}
+    }
   });
-  return best;
+
+  /* проход 2: автоподбор среди свободных (никто не занят дважды) */
+  RES.forEach(function(res){
+    if(res.used||res._target)return;
+    var best=null,bd=1e9;
+    ROSTER.forEach(function(r){
+      if(r.replaced||r.isRes)return;
+      if(claimed[r.n])return;
+      if(r.n===res.n)return;
+      var d=Math.abs(r.p[0]-res.p[0]);
+      if(d<bd){bd=d;best=r}
+    });
+    if(best){res._target=best;claimed[best.n]=true}
+  });
 }
+
+function findMatch(res){return res._target||null}
+
 function doSub(i){
-  var res=RES[i];if(res.used)return;
-  var tgt=findMatch(res);if(!tgt)return;
+  var res=RES[i];
+  if(res.used||!res._target)return;
+  var tgt=res._target;
+  if(tgt.replaced||tgt.isRes){computeResTargets();renderRes();return}
   asState.forEach(function(arr){var k=arr.indexOf(tgt.n);if(k>-1)arr[k]=res.n});
   res.used=true;res.sub=tgt.n;
   tgt.replaced=tgt.n;tgt.prevP=tgt.p;tgt.n=res.n;tgt.p=res.p.slice();tgt.isRes=true;
@@ -537,7 +556,9 @@ function undoSub(i){
   rebuildSquads();renderRoster();renderBlds();renderPairs();renderRes();
 }
 function renderRes(){
-  var g=document.getElementById('resGrid');if(!g)return;g.innerHTML='';
+  var g=document.getElementById('resGrid');if(!g)return;
+  computeResTargets();
+  g.innerHTML='';
   RES.forEach(function(res,i){
     var card=document.createElement('div');
     card.className='res-card'+(res.used?' done':'');
