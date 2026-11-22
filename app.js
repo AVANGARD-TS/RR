@@ -221,12 +221,13 @@ var ROSTER=[
   {n:'Elena',g:1,role:'Основа',p:[106,67,67],gates:[2,3]},
   {n:'Golodranez',g:1,role:'Основа',p:[101,91,83],gates:[2,3]},
 
-  /* ===== ГРУППА 2 · ЗАЩИТА ===== */
+  /* ===== ГРУППА 2 · ЗАЩИТА (14) ===== */
   {n:'Повелитель',g:2,role:'Средние',p:[107,69,66],gates:[]},
   {n:'Харон',g:2,role:'Средние',p:[105,80,70],gates:[]},
   {n:'ПринцеssaДури',g:2,role:'Средние',p:[100,70,59],gates:[]},
   {n:'KaNo',g:2,role:'Средние',p:[98,62,57],gates:[]},
   {n:'Chedrik',g:2,role:'Средние',p:[96,67,58],gates:[]},
+  {n:'КАК ТО ТАК',g:2,role:'Средние',p:[95,67,55],gates:[]},
   {n:'Ryouokay ¿?',g:2,role:'Средние',p:[94,59,53],gates:[]},
   {n:'maa.horoshaya',g:2,role:'Средние',p:[89,65,54],gates:[]},
   {n:'Vantera',g:2,role:'Средние',p:[88,57,54],gates:[]},
@@ -279,12 +280,11 @@ function rebuildSquads(){
   MID=ROSTER.filter(function(r){return r.g===2}).map(function(r){return [r.n,r.p[0]]});
   var g1=ROSTER.filter(function(r){return r.g===1});
   SOLOS=g1.filter(function(r){return r.solo}).map(function(r){return [r.n,r.p[0]]});
-  /* все не-соло Г1 — единый пул, топ-половина ведущие, низ-половина напарники (по возрастанию) */
   var paired=g1.filter(function(r){return !r.solo}).map(function(r){return [r.n,r.p[0]]})
     .sort(function(a,b){return b[1]-a[1]});
   var half=Math.ceil(paired.length/2);
-  G1A=paired.slice(0,half);                                  /* ведущие (сильные) */
-  G1H=paired.slice(half).sort(function(a,b){return a[1]-b[1]}); /* напарники (слабые, по возрастанию) */
+  G1A=paired.slice(0,half);
+  G1H=paired.slice(half).sort(function(a,b){return a[1]-b[1]});
   G3=ROSTER.filter(function(r){return r.g===3}).map(function(r){return r.n});
   P={};MID.forEach(function(m){P[m[0]]=m[1]});
   PAIRS=G1A.map(function(a,i){return {a:a,h:G1H[i],sum:a[1]+G1H[i][1]}});
@@ -468,7 +468,7 @@ function renderBlds(){
 autoAssign();renderBlds();
 var asR=document.getElementById('asReset');if(asR)asR.addEventListener('click',function(){autoAssign();renderBlds()});
 
-/* пары + соло группы 1 — без подписи «основа/помощник» */
+/* пары + соло группы 1 */
 function renderPairs(){
   var pg=document.getElementById('pairGrid');pg.innerHTML='';
 
