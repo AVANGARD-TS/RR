@@ -40,7 +40,7 @@ ru:{
   docTitle:'Резервуар',docDesc:'Резервуар в Tiles Survive',
   h1:'Гайд по рейду на Резервуар · Tiles Survive',kicker:'Tiles Survive · гайд по рейду',heroTitle:'Резервуар',
   r1t:'Группа 1 · Ударная',r1s:'сбивает таймеры захвата',r2t:'Группа 2 · Защита',r2s:'держит здания',r3t:'Группа 3 · Бочки',r3s:'качает бочки',
-  ppl6:'6 чел',ppl10:'10 чел',ppl14:'14 чел',
+  ppl6:'6 чел',ppl10:'10 чел',ppl13:'13 чел',ppl14:'14 чел',
   heroHint:'Тапай по меткам на карте — там всё расписано по объектам',
   s1h:'Карта боя',s1tag:'Тапай по меткам',mapToolbar:'Объекты и задачи',
   fAll:'Все',f1:'Ударная',f2:'Средние',f3:'Бочки',
@@ -118,7 +118,7 @@ en:{
   docTitle:'Reservoir',docDesc:'Reservoir Raid guide — Tiles Survive',
   h1:'Reservoir Raid guide · Tiles Survive',kicker:'Tiles Survive · raid guide',heroTitle:'Reservoir',
   r1t:'Group 1 · Strike',r1s:'breaks capture timers',r2t:'Group 2 · Defense',r2s:'holds the buildings',r3t:'Group 3 · Barrels',r3s:'farms the barrels',
-  ppl6:'6 players',ppl10:'10 players',ppl14:'14 players',
+  ppl6:'6 players',ppl10:'10 players',ppl13:'13 players',ppl14:'14 players',
   heroHint:'Tap the markers on the map — every object is explained there',
   s1h:'Battle Map',s1tag:'Tap the markers',mapToolbar:'Objects & tasks',
   fAll:'All',f1:'Strike',f2:'Mid',f3:'Barrels',
@@ -214,51 +214,44 @@ function t(k){var L=__I18N[LANG]||__I18N.ru;return (L[k]!==undefined?L[k]:(__I18
 /* ============ СОСТАВ ============ */
 var ROSTER=[
   /* ===== ГРУППА 1 · УДАРНАЯ (2 соло + 2 пары = 6) ===== */
-  {n:'Ms᭄ᴅᴇvɪʟᵝᵒˢˢ',g:1,role:'Основа',solo:true,p:[153,135,120],gates:[2,3]},
-  {n:'iamnotokay',g:1,role:'Основа',solo:true,p:[145,101,90],gates:[2,3]},
-  {n:'Strike',g:1,role:'Основа',p:[120,90,75],gates:[2,3]},
-  {n:'Тебе водить',g:1,role:'Основа',p:[112,70,66],gates:[2,3]},
-  {n:'Повелитель',g:1,role:'Помощник',p:[105,66,65],gates:[]},
-  {n:'Харон',g:1,role:'Помощник',p:[104,80,67],gates:[]},
+  {n:'MigRa',g:1,role:'Основа',solo:true,p:[152,106,96],gates:[2,3]},
+  {n:'iamnotokay',g:1,role:'Основа',solo:true,p:[151,106,95],gates:[2,3]},
+  {n:'Strike',g:1,role:'Основа',p:[126,95,80],gates:[2,3]},
+  {n:'Pika',g:1,role:'Основа',p:[112,79,75],gates:[2,3]},
+  {n:'Повелитель',g:1,role:'Помощник',p:[107,69,66],gates:[]},
+  {n:'Elena',g:1,role:'Помощник',p:[106,67,67],gates:[]},
 
-  /* ===== ГРУППА 2 · ЗАЩИТА (14) ===== */
-  {n:'Elena',g:2,role:'Средние',p:[103,63,63],gates:[]},
-  {n:'Pika',g:2,role:'Средние',p:[101,63,68],gates:[]},
-  {n:'Golodranez',g:2,role:'Средние',p:[100,90,82],gates:[]},
-  {n:'Пушистик',g:2,role:'Средние',p:[99,72,67],gates:[]},
-  {n:'ПринцеssaДури',g:2,role:'Средние',p:[96,66,57],gates:[]},
-  {n:'KaNo',g:2,role:'Средние',p:[94,60,55],gates:[]},
-  {n:'Chedrik',g:2,role:'Средние',p:[93,65,56],gates:[]},
-  {n:'КАК ТО ТАК',g:2,role:'Средние',p:[93,66,54],gates:[]},
-  {n:'Алиока',g:2,role:'Средние',p:[93,63,62],gates:[]},
-  {n:'maa.horoshaya',g:2,role:'Средние',p:[88,64,54],gates:[]},
-  {n:'Рop tha Мolly',g:2,role:'Средние',p:[88,58,52],gates:[]},
-  {n:'Vantera',g:2,role:'Средние',p:[86,55,53],gates:[]},
-  {n:'БеZумный♠',g:2,role:'Средние',p:[85,52,50],gates:[]},
-  {n:'Laksa',g:2,role:'Средние',p:[84,48,46],gates:[]},
+  /* ===== ГРУППА 2 · ЗАЩИТА ===== */
+  {n:'Харон',g:2,role:'Средние',p:[105,80,70],gates:[]},
+  {n:'Golodranez',g:2,role:'Средние',p:[101,91,83],gates:[]},
+  {n:'ПринцеssaДури',g:2,role:'Средние',p:[100,70,59],gates:[]},
+  {n:'KaNo',g:2,role:'Средние',p:[98,62,57],gates:[]},
+  {n:'Chedrik',g:2,role:'Средние',p:[96,67,58],gates:[]},
+  {n:'Ryouokay ¿?',g:2,role:'Средние',p:[94,59,53],gates:[]},
+  {n:'maa.horoshaya',g:2,role:'Средние',p:[89,65,54],gates:[]},
+  {n:'Vantera',g:2,role:'Средние',p:[88,57,54],gates:[]},
+  {n:'Athena.',g:2,role:'Средние',p:[86,60,57],gates:[]},
+  {n:'Рop tha Мolly',g:2,role:'Средние',p:[85,61,57],gates:[]},
+  {n:'гусь.',g:2,role:'Средние',p:[83,55,48],gates:[]},
+  {n:'Иван К',g:2,role:'Средние',p:[79,54,50],gates:[]},
+  {n:'Annkor',g:2,role:'Средние',p:[75,47,44],gates:[]},
 
   /* ===== ГРУППА 3 · БОЧКИ (10 самых слабых) ===== */
-  {n:'Athena.',g:3,role:'Бочки',p:[84,59,55],gates:[1]},
-  {n:'гусь.',g:3,role:'Бочки',p:[82,54,46],gates:[1]},
-  {n:'おっちゃん♡',g:3,role:'Бочки',p:[80,50,48],gates:[1]},
-  {n:'Батон',g:3,role:'Бочки',p:[71,52,48],gates:[1]},
-  {n:'ros',g:3,role:'Бочки',p:[70,62,48],gates:[1]},
-  {n:'p0n4i',g:3,role:'Бочки',p:[69,44,41],gates:[1]},
-  {n:'ミルフィーユ',g:3,role:'Бочки',p:[68,46,40],gates:[1]},
-  {n:'Valkyrie',g:3,role:'Бочки',p:[68,47,44],gates:[1]},
-  {n:'♡Б̶у̶л̶к̶а̶♡',g:3,role:'Бочки',p:[64,47,44],gates:[1]},
-  {n:'OUNCE',g:3,role:'Бочки',p:[54,50,50],gates:[1]}
+  {n:'Ана 4а',g:3,role:'Бочки',p:[74,55,52],gates:[1]},
+  {n:'ValGorkiy',g:3,role:'Бочки',p:[74,50,45],gates:[1]},
+  {n:'Charvik',g:3,role:'Бочки',p:[73,54,49],gates:[1]},
+  {n:'Milfa007',g:3,role:'Бочки',p:[73,54,49],gates:[1]},
+  {n:'Мила',g:3,role:'Бочки',p:[73,48,43],gates:[1]},
+  {n:'Коба',g:3,role:'Бочки',p:[73,49,46],gates:[1]},
+  {n:'Батон',g:3,role:'Бочки',p:[73,54,49],gates:[1]},
+  {n:'Valkyrie',g:3,role:'Бочки',p:[69,48,45],gates:[1]},
+  {n:'Артемида',g:3,role:'Бочки',p:[69,42,42],gates:[1]},
+  {n:'ros',g:3,role:'Бочки',p:[63,61,49],gates:[1]}
 ];
 
 var RES=[
-  {n:'Ryouokay ¿?',p:[93,60,52],target:'Laksa'},
-  {n:'Madmax',p:[76,54,44]},
-  {n:'Pilesha',p:[74,46,46]},
-  {n:'Koalaty',p:[74,56,51]},
-  {n:'Ана 4а',p:[72,53,50]},
-  {n:'Коба',p:[71,47,44]},
-  {n:'FanixRock',p:[64,41,38]},
-  {n:'DAVID.',p:[56,42,35]}
+  {n:'おっちゃん♡',p:[82,52,49]},
+  {n:'p0n4i',p:[71,45,42]}
 ];
 RES.forEach(function(r){r.used=false;r.sub=null;r._target=null});
 
@@ -348,6 +341,21 @@ var BLDS=[
 ];
 var asState=[];
 function autoAssign(){
+  /* адаптивная раскладка: если MID.length≠14, корректируем n у зданий */
+  var want=[3,3,2,2,2,2];
+  var diff=MID.length-14;
+  if(diff<0){
+    var d=-diff;
+    var order=[5,4,3,2,1,0];
+    for(var oi=0;oi<order.length&&d>0;oi++){
+      var bi=order[oi];
+      var cut=Math.min(want[bi]-(BLDS[bi].prio?3:1),d);
+      if(cut>0){want[bi]-=cut;d-=cut}
+    }
+  }else if(diff>0){
+    want[0]+=diff;
+  }
+  BLDS.forEach(function(b,i){b.n=want[i]});
   var srt=MID.slice().sort(function(a,b){return b[1]-a[1]}),i=0;
   asState=BLDS.map(function(b){var arr=srt.slice(i,i+b.n).map(function(m){return m[0]});i+=b.n;return arr});
 }
@@ -502,13 +510,11 @@ function placeOf(name){
   return null;
 }
 
-/* Считает уникальные цели: 1 резерв = 1 игрок.
-   Сначала явные таргеты, потом автоподбор среди ещё не занятых. */
 function computeResTargets(){
   var claimed={};
   RES.forEach(function(res){res._target=null});
 
-  /* проход 1: явные таргеты (Ryouokay → Laksa) */
+  /* проход 1: явные таргеты (если заданы) */
   RES.forEach(function(res){
     if(res.used)return;
     if(res.target&&!claimed[res.target]){
@@ -518,7 +524,7 @@ function computeResTargets(){
     }
   });
 
-  /* проход 2: автоподбор среди свободных (никто не занят дважды) */
+  /* проход 2: автоподбор среди свободных */
   RES.forEach(function(res){
     if(res.used||res._target)return;
     var best=null,bd=1e9;
