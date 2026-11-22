@@ -50,8 +50,8 @@ ru:{
   s2h:'Группы и задачи',s2tag:'Тап — свернуть',
   g1t:'Группа 1 · Ударная',g1s:'2 соло + 2 пары',
   g1p1:'Назначение — <b>сбивать таймер точек захвата весь ивент</b>, двигаясь <b>по часовой стрелке</b>. Летаем по карте, помогаем остальным и друг другу выбивать сильных противников.',
-  g1p2:'Два сильнейших игрока летают <b>соло, без помощников</b>. Остальные собираются в пары по правилу: <b>самый слабый помощник идёт к самому сильному</b>. Если основу жгут — помощник первым отрядом заходит к нему в гарнизон. Если помощь не нужна — помощник сбивает противников с бочек.',
-  g1p3:'<b>Захват точки — 2 мин 40 сек.</b> Когда до конца вражеского захвата остаётся <b>60 сек</b> — сильный (соло или с помощником) делает ТП и летит сбивать таймер.',
+  g1p2:'Два сильнейших игрока летают <b>соло, без напарников</b>. Остальные собираются в пары по правилу: <b>самый слабый напарник идёт к самому сильному</b>. Если ведущего жгут — напарник первым отрядом заходит к нему в гарнизон. Если помощь не нужна — напарник сбивает противников с бочек.',
+  g1p3:'<b>Захват точки — 2 мин 40 сек.</b> Когда до конца вражеского захвата остаётся <b>60 сек</b> — сильный (соло или с напарником) делает ТП и летит сбивать таймер.',
   g2t:'Группа 2 · Защита',g2s:'Контроль зданий',
   g2p1:'Обеспечиваем <b>контроль захваченных зданий</b>. Приоритет — <b>вертолетная площадка</b> и <b>военный завод</b>: на каждом по <b>три сильных игрока</b>.',
   g2p2:'Распределяемся по 2–3 человека, в каждой связке — <b>один защищающий</b>: он следит за гарнизоном и обновляет его релоком, если в гарнизоне <b>меньше 50%</b> — отошёл в сторону, вода качается дальше, а в гарнизон идёт уже полный отряд. Остальные 1–2 человека сжигают противника или выигрывают время на переотправку.',
@@ -63,16 +63,16 @@ ru:{
   sq1:'1 отряд',sq2:'2 отряд',sq3:'3 отряд',sqHome:'1 дома',sq25:'2–5 отряды',
   s3h:'Центральный резервуар',s3tag:'Два сценария',
   scIf1:'Если мы сильнее',sc1h:'Сценарий 1',sc1v:'Центр держим',
-  sc1p:'Самый сильный игрок и его помощник <b>в состоянии самостоятельно удержать центральный резервуар</b> у противника.',
+  sc1p:'Самый сильный игрок и его напарник <b>в состоянии самостоятельно удержать центральный резервуар</b> у противника.',
   scIf2:'Противник ровня или сильнее',sc2h:'Сценарий 2',sc2v:'Сбиваем время, не удерживаем',
-  sc2p:'Самый сильный игрок и его помощник летят <b>только сбивать время захвата</b>. Дальше перемещаются на необходимые объекты — и там так же сбивают время.',
+  sc2p:'Самый сильный игрок и его напарник летят <b>только сбивать время захвата</b>. Дальше перемещаются на необходимые объекты — и там так же сбивают время.',
   s4h:'Распределение игроков',s4tag:'Баланс по силам',
   searchPh:'Поиск по нику…',fg1:'Группа 1',thPlayer:'Игрок',thGroup:'Группа',
   tblFoot:'I, II, III — сила отрядов · ✓ — отряд с галкой: остаётся на воротах · синяя буква — группа по точкам (А–Е)',
   s5h:'Назначение по точкам',s5tag:'Авто по силе · копируй состав',
   as2:'Группа 2 · кто где стоит',as2hint:'Координация по буквам: завод — группа А, вертолётка — Б, дальше В–Е по два человека. Иконка копирования — скопировать состав группы для чата.',
-  as1:'Группа 1 · соло и пары',as1hint:'Два сильнейших летают соло. Остальные — в парах по правилу «слабый помощник к сильной основе». Иконка копирования — скопировать для чата.',
-  asNote:'<b>Правило 60 секунд.</b> Захват точки идёт <b>2 мин 40 сек</b>. Когда до конца вражеского таймера захвата остаётся <b>60 сек</b> — сильный (соло или с помощником) <b>делает ТП и летит сбивать</b>. Так цепочка не останавливается, а схема телепортации (бесплатно → 1 релокатор) не сбивается.',
+  as1:'Группа 1 · соло и пары',as1hint:'Два сильнейших летают соло. Остальные — в парах по правилу «слабый напарник к сильному». Иконка копирования — скопировать для чата.',
+  asNote:'<b>Правило 60 секунд.</b> Захват точки идёт <b>2 мин 40 сек</b>. Когда до конца вражеского таймера захвата остаётся <b>60 сек</b> — сильный (соло или с напарником) <b>делает ТП и летит сбивать</b>. Так цепочка не останавливается, а схема телепортации (бесплатно → 1 релокатор) не сбивается.',
   s6h:'Резерв · замены',s6tag:'Каждый выходит 1 раз',
   resHint:'Замена делается <b>один раз за ивент</b>. Каждому резервисту подобран <b>уникальный игрок</b> — 1 резерв заменяет 1 игрока. Тапни «Заменить», и резервист встанет в таблицу, на точку и в пары вместо выбывшего.',
   s7h:'Схема телепортации',s7tag:'Тапай по шагам',
@@ -93,7 +93,7 @@ ru:{
   rl2:'<b>Сбитие — только группа 1</b>, строго по часовой стрелке.',
   rl3:'<b>Читаем чат рейда</b> — он открывается в момент начала резервуара.',
   rl4:'<b>Защищающий обновляет гарнизон релоком</b>, если в нём меньше 50%.',
-  rl5:'<b>Захват точки — 2 мин 40 сек</b>: за 60 сек до конца вражеского захвата сильный с помощником летят сбивать таймер.',
+  rl5:'<b>Захват точки — 2 мин 40 сек</b>: за 60 сек до конца вражеского захвата сильный с напарником летят сбивать таймер.',
   rl6:'<b>Телепортируемся по таймеру</b> — бесплатно / 1 релокатор / бесплатно.',
   rn1:'<b>Никуда с точек не бежим</b> и никого не спасаем — всё только по плану.',
   rn2:'<b>Группы 2 и 3 не летят на помощь</b> — за помощь отвечает группа 1.',
@@ -105,12 +105,12 @@ ru:{
   zFull:'Во весь экран',zFit:'Вся карта',zIn:'Приблизить',zOut:'Отдалить',shClose:'Закрыть',
   grp:'Группа',grpL:'группа',
   mkStand:'Стоят сейчас:',mkShared:'Общая группа:',mkSharedTail:'рассаживаются сами по свободным бочкам.',mkBarrels:'Бочки · группа 3',
-  power:'Сила',showMap:'Показать на карте',pair:'Пара',pairMain:'основа',pairHelp:'помощник',
-  solo:'Соло',soloNote:'без помощника',
+  power:'Сила',showMap:'Показать на карте',pair:'Пара',
+  solo:'Соло',soloNote:'без напарника',
   and:'и',copyBtn:'Скопировать',
   subFor:'вместо',subRs:'из резерва, за',subtag:'резерв',
   resMatch:'Ближайший по силе I отряда:',resMatchTarget:'Целевая замена:',resBtn:'Заменить:',resOut1:'Вышел вместо',resOut2:'уже в таблице, на точке и в парах.',resUndo:'Отменить замену',resNone:'Некого заменять.',
-  roles:{'Основа':'Основа','Помощник':'Помощник','Средние':'Средние','Бочки':'Бочки'},
+  roles:{'Основа':'Основа','Средние':'Средние','Бочки':'Бочки'},
   blds:['Военный завод','Вертолетная площадка','Комплекс разработки','Солнечная электростанция','Водоочистительный центр · верх','Водоочистительный центр · низ'],
   marks:null
 },
@@ -128,7 +128,7 @@ en:{
   s2h:'Groups & tasks',s2tag:'Tap to collapse',
   g1t:'Group 1 · Strike',g1s:'2 solo + 2 pairs',
   g1p1:'Our mission — <b>break capture timers all event long</b>, moving <b>clockwise</b>. We fly around the map, help the others and each other knock out strong enemies.',
-  g1p2:'The two strongest players fly <b>solo, without backups</b>. The rest form pairs by the rule: <b>the weakest backup goes to the strongest main</b>. If a main is being burned — the backup enters his garrison with the first squad. If no help is needed — the backup knocks enemies off the barrels.',
+  g1p2:'The two strongest players fly <b>solo, without partners</b>. The rest form pairs by the rule: <b>the weakest partner goes to the strongest</b>. If a leader is being burned — the partner enters his garrison with the first squad. If no help is needed — the partner knocks enemies off the barrels.',
   g1p3:'<b>Capturing a point takes 2 min 40 sec.</b> When <b>60 sec</b> remain on the enemy capture timer — the strong player (solo or paired) teleports and flies to break it.',
   g2t:'Group 2 · Defense',g2s:'Building control',
   g2p1:'We keep <b>control of captured buildings</b>. Priority — the <b>helipad</b> and the <b>munitions factory</b>: <b>three strong players</b> on each.',
@@ -141,15 +141,15 @@ en:{
   sq1:'Squad 1',sq2:'Squad 2',sq3:'Squad 3',sqHome:'1 at home',sq25:'Squads 2–5',
   s3h:'Central Reservoir',s3tag:'Two scenarios',
   scIf1:'If we are stronger',sc1h:'Scenario 1',sc1v:'We hold the center',
-  sc1p:'The strongest player and his backup <b>can hold the central reservoir</b> against the enemy on their own.',
+  sc1p:'The strongest player and his partner <b>can hold the central reservoir</b> against the enemy on their own.',
   scIf2:'Enemy is equal or stronger',sc2h:'Scenario 2',sc2v:'Break the timer, don\u2019t hold',
-  sc2p:'The strongest player and his backup fly <b>only to break capture timers</b>. Then they move to the needed objects — and break timers there too.',
+  sc2p:'The strongest player and his partner fly <b>only to break capture timers</b>. Then they move to the needed objects — and break timers there too.',
   s4h:'Player Assignments',s4tag:'Power balance',
   searchPh:'Search by nickname…',fg1:'Group 1',thPlayer:'Player',thGroup:'Group',
   tblFoot:'I, II, III — squad power · ✓ — checked squad: stays at the gates · blue letter — point group (A–E)',
   s5h:'Point Assignments',s5tag:'Auto by power · copy the roster',
   as2:'Group 2 · positions',as2hint:'Coordination by letters: factory — group A, helipad — B, then C–E with two players each. The copy icon copies the group roster for the chat.',
-  as1:'Group 1 · solos and pairs',as1hint:'The two strongest fly solo. The rest form pairs by the rule "weak backup to strong main". The copy icon copies for the chat.',
+  as1:'Group 1 · solos and pairs',as1hint:'The two strongest fly solo. The rest form pairs by the rule "weak partner to strong leader". The copy icon copies for the chat.',
   asNote:'<b>The 60-second rule.</b> Capturing a point takes <b>2 min 40 sec</b>. When <b>60 sec</b> remain on the enemy capture timer — the strong player (solo or paired) <b>teleports and flies to break it</b>. The chain never stops and the teleport scheme (free → 1 relocator) stays intact.',
   s6h:'Reserve · Substitutions',s6tag:'Each subs in once',
   resHint:'Substitution happens <b>once per event</b>. Each reserve player is matched with a <b>unique</b> player — 1 reserve replaces 1 player. Tap "Substitute" and the reserve takes his place in the table, on the point and in the pairs.',
@@ -171,7 +171,7 @@ en:{
   rl2:'<b>Breaking is group 1 only</b>, strictly clockwise.',
   rl3:'<b>Read the raid chat</b> — it opens when the reservoir starts.',
   rl4:'<b>The defender refreshes the garrison with a reloc</b> when it drops below 50%.',
-  rl5:'<b>Capturing takes 2 min 40 sec</b>: 60 sec before the enemy capture ends, the strong player and the backup fly to break the timer.',
+  rl5:'<b>Capturing takes 2 min 40 sec</b>: 60 sec before the enemy capture ends, the strong player and the partner fly to break the timer.',
   rl6:'<b>Teleport by the timer</b> — free / 1 relocator / free.',
   rn1:'<b>We don\u2019t run anywhere from our points</b> and save no one — everything by the plan.',
   rn2:'<b>Groups 2 and 3 don\u2019t fly to help</b> — help is group 1\u2019s job.',
@@ -183,15 +183,15 @@ en:{
   zFull:'Fullscreen',zFit:'Fit map',zIn:'Zoom in',zOut:'Zoom out',shClose:'Close',
   grp:'Group',grpL:'group',
   mkStand:'Stationed now:',mkShared:'Shared group:',mkSharedTail:'players seat themselves on free barrels.',mkBarrels:'Barrels · group 3',
-  power:'Power',showMap:'Show on map',pair:'Pair',pairMain:'main',pairHelp:'backup',
-  solo:'Solo',soloNote:'no backup',
+  power:'Power',showMap:'Show on map',pair:'Pair',
+  solo:'Solo',soloNote:'no partner',
   and:'and',copyBtn:'Copy',
   subFor:'replacing',subRs:'from reserve for',subtag:'reserve',
   resMatch:'Closest by squad I power:',resMatchTarget:'Targeted substitution:',resBtn:'Substitute:',resOut1:'Subbed in for',resOut2:'already in the table, on the point and in pairs.',resUndo:'Undo substitution',resNone:'No one to replace.',
-  roles:{'Основа':'Main','Помощник':'Backup','Средние':'Mid','Бочки':'Barrels'},
+  roles:{'Основа':'Main','Средние':'Mid','Бочки':'Barrels'},
   blds:['Munitions Factory','Abandoned Helipad','Dev Compound','Solar Power Station','Water Treatment Center · top','Water Treatment Center · bottom'],
   marks:[
-    {t:'Central Reservoir',d:'<b>Two scenarios.</b> If we are stronger — <b>we hold the center</b>. If the enemy is equal or stronger — the strongest player and the backup <b>only break the capture timer</b> and move on to the next objects.'},
+    {t:'Central Reservoir',d:'<b>Two scenarios.</b> If we are stronger — <b>we hold the center</b>. If the enemy is equal or stronger — the strongest player and the partner <b>only break the capture timer</b> and move on to the next objects.'},
     {t:'Dev Compound · group В',d:'Our building. Held by <b>group В</b> — two mid players. We never leave our point and don\u2019t fly to help.'},
     {t:'Munitions Factory · group А',d:'<b>Group 2 priority.</b> <b>Group А — the three strongest</b> mid players stand here. The defender refreshes the garrison with a reloc when it drops <b>below 50%</b>.'},
     {t:'Abandoned Helipad · group Б',d:'<b>Group 2 priority</b> — the helipad from the plan, <b>group Б</b> (three players) stands here. Keep the garrison full: if burned — squads 1 and 2 home, 3rd in garrison.'},
@@ -218,12 +218,12 @@ var ROSTER=[
   {n:'iamnotokay',g:1,role:'Основа',solo:true,p:[151,106,95],gates:[2,3]},
   {n:'Strike',g:1,role:'Основа',p:[126,95,80],gates:[2,3]},
   {n:'Pika',g:1,role:'Основа',p:[112,79,75],gates:[2,3]},
-  {n:'Повелитель',g:1,role:'Помощник',p:[107,69,66],gates:[]},
-  {n:'Elena',g:1,role:'Помощник',p:[106,67,67],gates:[]},
+  {n:'Elena',g:1,role:'Основа',p:[106,67,67],gates:[2,3]},
+  {n:'Golodranez',g:1,role:'Основа',p:[101,91,83],gates:[2,3]},
 
   /* ===== ГРУППА 2 · ЗАЩИТА ===== */
+  {n:'Повелитель',g:2,role:'Средние',p:[107,69,66],gates:[]},
   {n:'Харон',g:2,role:'Средние',p:[105,80,70],gates:[]},
-  {n:'Golodranez',g:2,role:'Средние',p:[101,91,83],gates:[]},
   {n:'ПринцеssaДури',g:2,role:'Средние',p:[100,70,59],gates:[]},
   {n:'KaNo',g:2,role:'Средние',p:[98,62,57],gates:[]},
   {n:'Chedrik',g:2,role:'Средние',p:[96,67,58],gates:[]},
@@ -279,12 +279,15 @@ function rebuildSquads(){
   MID=ROSTER.filter(function(r){return r.g===2}).map(function(r){return [r.n,r.p[0]]});
   var g1=ROSTER.filter(function(r){return r.g===1});
   SOLOS=g1.filter(function(r){return r.solo}).map(function(r){return [r.n,r.p[0]]});
-  G1A=g1.filter(function(r){return !r.solo&&r.role==='Основа'}).map(function(r){return [r.n,r.p[0]]});
-  G1H=g1.filter(function(r){return !r.solo&&r.role==='Помощник'}).map(function(r){return [r.n,r.p[0]]});
+  /* все не-соло Г1 — единый пул, топ-половина ведущие, низ-половина напарники (по возрастанию) */
+  var paired=g1.filter(function(r){return !r.solo}).map(function(r){return [r.n,r.p[0]]})
+    .sort(function(a,b){return b[1]-a[1]});
+  var half=Math.ceil(paired.length/2);
+  G1A=paired.slice(0,half);                                  /* ведущие (сильные) */
+  G1H=paired.slice(half).sort(function(a,b){return a[1]-b[1]}); /* напарники (слабые, по возрастанию) */
   G3=ROSTER.filter(function(r){return r.g===3}).map(function(r){return r.n});
   P={};MID.forEach(function(m){P[m[0]]=m[1]});
-  var hasc=G1H.slice().sort(function(x,y){return x[1]-y[1]});
-  PAIRS=G1A.map(function(a,i){return {a:a,h:hasc[i],sum:a[1]+hasc[i][1]}});
+  PAIRS=G1A.map(function(a,i){return {a:a,h:G1H[i],sum:a[1]+G1H[i][1]}});
   STAGE_PAIRS=PAIRS.slice().sort(function(x,y){return y.sum-x.sum});
 }
 rebuildSquads();
@@ -293,7 +296,7 @@ renderRoster();
 /* ============ МЕТКИ КАРТЫ ============ */
 var MARKS = [
   {x:49.5,y:45.5,icon:'star',g:[1],t:'Центральный резервуар',
-   d:'<b>Два сценария.</b> Мы сильнее — <b>держим центр</b>. Противник ровня или сильнее — сильнейший с помощником <b>только сбивает время захвата</b> и летит на следующие объекты.'},
+   d:'<b>Два сценария.</b> Мы сильнее — <b>держим центр</b>. Противник ровня или сильнее — сильнейший с напарником <b>только сбивает время захвата</b> и летит на следующие объекты.'},
   {x:37,y:32,icon:'flask',g:[2],ours:1,bld:2,t:'Комплекс разработки · группа В',
    d:'Наше здание. Держит <b>группа В</b> — два человека из средних. Свою точку не покидаем, на помощь не летим.'},
   {x:62.7,y:65.5,icon:'cross',g:[2],ours:1,bld:0,up:1,t:'Военный завод · группа А',
@@ -341,7 +344,6 @@ var BLDS=[
 ];
 var asState=[];
 function autoAssign(){
-  /* адаптивная раскладка: если MID.length≠14, корректируем n у зданий */
   var want=[3,3,2,2,2,2];
   var diff=MID.length-14;
   if(diff<0){
@@ -466,7 +468,7 @@ function renderBlds(){
 autoAssign();renderBlds();
 var asR=document.getElementById('asReset');if(asR)asR.addEventListener('click',function(){autoAssign();renderBlds()});
 
-/* пары + соло группы 1 */
+/* пары + соло группы 1 — без подписи «основа/помощник» */
 function renderPairs(){
   var pg=document.getElementById('pairGrid');pg.innerHTML='';
 
@@ -494,7 +496,7 @@ function renderPairs(){
       +'<span class="sum">'+t('power')+' '+p.sum+'</span>'
       +'<button class="copy-btn" type="button" title="'+t('copyBtn')+'" aria-label="'+t('copyBtn')+'">'+COPY_ICON+'</button>'
       +'</div>'
-      +'<p class="who"><b>'+p.a[0]+'</b> ('+t('pairMain')+', '+p.a[1]+') + <b>'+p.h[0]+'</b> ('+t('pairHelp')+', '+p.h[1]+')</p>';
+      +'<p class="who"><b>'+p.a[0]+'</b> ('+p.a[1]+') + <b>'+p.h[0]+'</b> ('+p.h[1]+')</p>';
     var cb=d.querySelector('.copy-btn');
     cb.addEventListener('click',function(){
       copyText(t('pair')+' '+(i+1)+': '+p.a[0]+' '+t('and')+' '+p.h[0],cb);
@@ -514,7 +516,6 @@ function computeResTargets(){
   var claimed={};
   RES.forEach(function(res){res._target=null});
 
-  /* проход 1: явные таргеты (если заданы) */
   RES.forEach(function(res){
     if(res.used)return;
     if(res.target&&!claimed[res.target]){
@@ -524,7 +525,6 @@ function computeResTargets(){
     }
   });
 
-  /* проход 2: автоподбор среди свободных */
   RES.forEach(function(res){
     if(res.used||res._target)return;
     var best=null,bd=1e9;
